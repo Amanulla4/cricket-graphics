@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/cricket-graphics/static/css/main.e6c13ad2.css",
+    "main.js": "/cricket-graphics/static/js/main.38561d6a.js",
+    "static/js/453.85067da2.chunk.js": "/cricket-graphics/static/js/453.85067da2.chunk.js",
+    "index.html": "/cricket-graphics/index.html",
+    "main.e6c13ad2.css.map": "/cricket-graphics/static/css/main.e6c13ad2.css.map",
+    "main.38561d6a.js.map": "/cricket-graphics/static/js/main.38561d6a.js.map",
+    "453.85067da2.chunk.js.map": "/cricket-graphics/static/js/453.85067da2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.38561d6a.js"
+  ]
+}
